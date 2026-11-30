@@ -1,1 +1,1 @@
-{"base": "954dd62039", "parent": "debian/jazzy/influxdb_store", "previous": "433be91578", "trim": "", "trimbase": ""}
+{"base": "db18f17e51", "parent": "debian/jazzy/influxdb_store", "previous": "327b111fa7", "trim": "", "trimbase": ""}
