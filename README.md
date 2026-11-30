@@ -1,3 +1,44 @@
+## jsk_3rdparty (lyrical) - 3.0.2-3
+
+The packages in the `jsk_3rdparty` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --track lyrical --no-pull-request jsk_3rdparty` on `Mon, 30 Nov 2026 23:16:18 -0000`
+
+These packages were released:
+- `chaplus_ros`
+- `emotion_analyzer`
+- `gdrive_ros`
+- `google_chat_ros`
+- `influxdb_store`
+- `jsk_power_switching_tools`
+- `nfc_ros`
+- `respeaker_ros`
+- `ros_speech_recognition`
+- `rospatlite`
+- `rosping`
+- `sesame_ros`
+- `switchbot_ros`
+- `zdepth`
+- `zdepth_image_transport`
+
+These packages were explicitly ignored:
+- `voicevox`
+
+Version of package(s) in repository `jsk_3rdparty`:
+
+- upstream repository: https://github.com/jsk-ros-pkg/jsk_3rdparty.git
+- release repository: https://github.com/tork-a/jsk_3rdparty-release.git
+- rosdistro version: `3.0.2-1`
+- old version: `3.0.2-2`
+- new version: `3.0.2-3`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## jsk_3rdparty (lyrical) - 3.0.2-2
 
 The packages in the `jsk_3rdparty` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --track lyrical jsk_3rdparty` on `Mon, 30 Nov 2026 22:42:19 -0000`
